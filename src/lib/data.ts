@@ -31,7 +31,7 @@ export const personal = {
   bio: "I build fast web applications, reliable backend systems, and agentic AI orchestration pipelines that hold up in production.",
   email: "gouravkrishna23@gmail.com",
   resumeUrl:
-    "https://drive.google.com/file/d/1PgF7vbqb2VOqgVUcuaIL-dvH9sIUY1kM/view?usp=sharing",
+    "https://drive.google.com/file/d/1KERbZWHsubbZttcuwru2Rke7CNhGbWuA/view?usp=drive_link",
   github: "https://github.com/tamatar-23",
   linkedin: "https://www.linkedin.com/in/gouravk2304",
   instagram: "https://instagram.com/gouravk2304",
