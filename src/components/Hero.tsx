@@ -93,6 +93,16 @@ export const Hero: React.FC = () => {
               <span>View works</span>
               <ArrowDownRight size={15} weight="regular" />
             </a>
+
+            <a
+              href={personal.resumeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 whitespace-nowrap rounded-md border border-border bg-bg-elevated px-5 py-2.5 text-sm font-medium text-text transition-colors duration-150 hover:bg-bg-warm active:scale-[0.98]"
+            >
+              <span>Resume</span>
+              <ArrowUpRight size={15} weight="regular" />
+            </a>
           </div>
 
           {/* Quiet inline profile & off-screen icon links */}
