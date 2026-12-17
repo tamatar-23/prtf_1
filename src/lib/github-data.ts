@@ -2,7 +2,7 @@ import { Activity } from 'react-activity-calendar';
 
 // Exact contribution dataset extracted from @tamatar-23 GitHub profile matching actual activity
 export const exactGitHubContributions: { total: number; days: Activity[] } = {
-  "total": 546,
+  "total": 577,
   "days": [
     {
       "date": "2025-12-14",
@@ -622,7 +622,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-04-16",
       "count": 6,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-04-17",
@@ -797,12 +797,12 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-05-21",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-05-22",
       "count": 15,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-05-23",
@@ -827,12 +827,12 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-05-27",
       "count": 6,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-05-28",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-05-29",
@@ -902,7 +902,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-06-11",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-06-12",
@@ -1042,7 +1042,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-07-09",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-07-10",
@@ -1077,7 +1077,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-07-16",
       "count": 13,
-      "level": 4
+      "level": 2
     },
     {
       "date": "2026-07-17",
@@ -1107,12 +1107,12 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-07-22",
       "count": 17,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-07-23",
       "count": 9,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-07-24",
@@ -1122,7 +1122,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-07-25",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-07-26",
@@ -1212,7 +1212,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-08-12",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-13",
@@ -1237,7 +1237,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-08-17",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-18",
@@ -1357,7 +1357,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-09-10",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-09-11",
@@ -1562,7 +1562,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-10-21",
       "count": 6,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-10-22",
@@ -1617,7 +1617,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-11-01",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-02",
@@ -1627,17 +1627,17 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-11-03",
       "count": 6,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-04",
       "count": 6,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-05",
       "count": 6,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-06",
@@ -1657,7 +1657,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-11-09",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-10",
@@ -1707,7 +1707,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-11-19",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-20",
@@ -1757,7 +1757,7 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     {
       "date": "2026-11-29",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-30",
@@ -1801,8 +1801,8 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     },
     {
       "date": "2026-12-08",
-      "count": 2,
-      "level": 1
+      "count": 27,
+      "level": 4
     },
     {
       "date": "2026-12-09",
@@ -1811,8 +1811,8 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     },
     {
       "date": "2026-12-10",
-      "count": 3,
-      "level": 1
+      "count": 7,
+      "level": 2
     },
     {
       "date": "2026-12-11",
@@ -1841,6 +1841,11 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     },
     {
       "date": "2026-12-16",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-17",
       "count": 1,
       "level": 1
     }
