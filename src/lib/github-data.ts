@@ -2,7 +2,7 @@ import { Activity } from 'react-activity-calendar';
 
 // Exact contribution dataset extracted from @tamatar-23 GitHub profile matching actual activity
 export const exactGitHubContributions: { total: number; days: Activity[] } = {
-  "total": 588,
+  "total": 589,
   "days": [
     {
       "date": "2025-12-21",
@@ -1846,6 +1846,11 @@ export const exactGitHubContributions: { total: number; days: Activity[] } = {
     },
     {
       "date": "2026-12-24",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-25",
       "count": 1,
       "level": 1
     }
